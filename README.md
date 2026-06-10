@@ -179,3 +179,4 @@ git commit -m "Conflito resolvido"
 # Conclusão
 
 Aprendemos que o Git é uma ferramenta essencial para o controle de versões, permitindo registrar alterações em projetos, voltar versões anteriores e organizar o desenvolvimento de forma mais segura. Além disso, o uso de plataformas de versionamento em nuvem, como GitHub, BitBucket e Azure Repos, facilita o armazenamento online e o trabalho em equipe, tornando a colaboração mais eficiente e organizada.
+Oi Manu
